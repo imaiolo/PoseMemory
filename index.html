@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Pose Memory</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tabler-icons/3.19.0/iconfont/tabler-icons.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ═══ TEIAS (cantos + laterais) ════════════════════ -->
+<svg class="web-svg web-tl" width="260" height="260" viewBox="0 0 260 260" style="opacity:.22">
+  <g stroke="#bb0000" fill="none" stroke-width="0.9">
+    <line x1="0" y1="0" x2="260" y2="0"/><line x1="0" y1="0" x2="240" y2="85"/>
+    <line x1="0" y1="0" x2="184" y2="184"/><line x1="0" y1="0" x2="85" y2="240"/>
+    <line x1="0" y1="0" x2="0" y2="260"/>
+    <path d="M70,0 Q66,28 48,48 Q28,66 0,70"/>
+    <path d="M140,0 Q133,56 95,95 Q56,133 0,140"/>
+    <path d="M210,0 Q200,84 143,143 Q84,200 0,210"/>
+  </g>
+</svg>
+<!-- TR -->
+<svg class="web-svg web-tr" width="260" height="260" viewBox="0 0 260 260" style="opacity:.22">
+  <g stroke="#bb0000" fill="none" stroke-width="0.9">
+    <line x1="0" y1="0" x2="260" y2="0"/><line x1="0" y1="0" x2="240" y2="85"/>
+    <line x1="0" y1="0" x2="184" y2="184"/><line x1="0" y1="0" x2="85" y2="240"/>
+    <line x1="0" y1="0" x2="0" y2="260"/>
+    <path d="M70,0 Q66,28 48,48 Q28,66 0,70"/>
+    <path d="M140,0 Q133,56 95,95 Q56,133 0,140"/>
+    <path d="M210,0 Q200,84 143,143 Q84,200 0,210"/>
+  </g>
+</svg>
+<!-- BL -->
+<svg class="web-svg web-bl" width="180" height="180" viewBox="0 0 260 260" style="opacity:.16">
+  <g stroke="#bb0000" fill="none" stroke-width="0.8">
+    <line x1="0" y1="0" x2="260" y2="0"/><line x1="0" y1="0" x2="184" y2="184"/>
+    <line x1="0" y1="0" x2="0" y2="260"/>
+    <path d="M90,0 Q85,38 52,52 Q38,85 0,90"/>
+    <path d="M180,0 Q170,76 101,101 Q76,170 0,180"/>
+  </g>
+</svg>
+<!-- BR -->
+<svg class="web-svg web-br" width="180" height="180" viewBox="0 0 260 260" style="opacity:.16">
+  <g stroke="#bb0000" fill="none" stroke-width="0.8">
+    <line x1="0" y1="0" x2="260" y2="0"/><line x1="0" y1="0" x2="184" y2="184"/>
+    <line x1="0" y1="0" x2="0" y2="260"/>
+    <path d="M90,0 Q85,38 52,52 Q38,85 0,90"/>
+    <path d="M180,0 Q170,76 101,101 Q76,170 0,180"/>
+  </g>
+</svg>
+<!-- Mid lateral esquerda -->
+<svg class="web-svg web-mid-l" width="100" height="100" viewBox="0 0 140 140" style="opacity:.12">
+  <g stroke="#cc1111" fill="none" stroke-width="0.8">
+    <line x1="0" y1="0" x2="140" y2="0"/><line x1="0" y1="0" x2="99" y2="99"/>
+    <line x1="0" y1="0" x2="0" y2="140"/>
+    <path d="M50,0 Q46,20 28,28 Q20,46 0,50"/>
+    <path d="M100,0 Q93,42 56,56 Q42,93 0,100"/>
+  </g>
+</svg>
+<!-- Mid lateral direita -->
+<svg class="web-svg web-mid-r" width="100" height="100" viewBox="0 0 140 140" style="opacity:.12">
+  <g stroke="#cc1111" fill="none" stroke-width="0.8">
+    <line x1="0" y1="0" x2="140" y2="0"/><line x1="0" y1="0" x2="99" y2="99"/>
+    <line x1="0" y1="0" x2="0" y2="140"/>
+    <path d="M50,0 Q46,20 28,28 Q20,46 0,50"/>
+    <path d="M100,0 Q93,42 56,56 Q42,93 0,100"/>
+  </g>
+</svg>
+
+<!-- ═══ ARANHAS PENDURADAS (6) ════════════════════════ -->
+<div class="spider-hang sp-a">
+  <div class="thread"></div>
+  <div class="body">
+    <svg width="42" height="46" viewBox="0 0 42 46">
+      <ellipse cx="21" cy="32" rx="9" ry="10" fill="#cc0000"/>
+      <circle cx="21" cy="18" r="7" fill="#cc0000"/>
+      <circle cx="18.5" cy="17" r="1.6" fill="#1a0000" opacity=".9"/>
+      <circle cx="23.5" cy="17" r="1.6" fill="#1a0000" opacity=".9"/>
+      <line x1="12" y1="27" x2="0" y2="20" stroke="#990000" stroke-width="1.4"/>
+      <line x1="12" y1="31" x2="0" y2="31" stroke="#990000" stroke-width="1.4"/>
+      <line x1="12" y1="35" x2="1" y2="41" stroke="#990000" stroke-width="1.4"/>
+      <line x1="30" y1="27" x2="42" y2="20" stroke="#990000" stroke-width="1.4"/>
+      <line x1="30" y1="31" x2="42" y2="31" stroke="#990000" stroke-width="1.4"/>
+      <line x1="30" y1="35" x2="41" y2="41" stroke="#990000" stroke-width="1.4"/>
+    </svg>
+  </div>
+</div>
+<div class="spider-hang sp-b">
+  <div class="thread"></div>
+  <div class="body">
+    <svg width="28" height="32" viewBox="0 0 42 46">
+      <ellipse cx="21" cy="32" rx="9" ry="10" fill="#aa0000"/>
+      <circle cx="21" cy="18" r="7" fill="#aa0000"/>
+      <line x1="12" y1="27" x2="0" y2="20" stroke="#880000" stroke-width="1.4"/>
+      <line x1="12" y1="31" x2="0" y2="31" stroke="#880000" stroke-width="1.4"/>
+      <line x1="30" y1="27" x2="42" y2="20" stroke="#880000" stroke-width="1.4"/>
+      <line x1="30" y1="31" x2="42" y2="31" stroke="#880000" stroke-width="1.4"/>
+    </svg>
+  </div>
+</div>
+<div class="spider-hang sp-c">
+  <div class="thread"></div>
+  <div class="body">
+    <svg width="36" height="40" viewBox="0 0 42 46">
+      <ellipse cx="21" cy="32" rx="9" ry="10" fill="#bb0000"/>
+      <circle cx="21" cy="18" r="7" fill="#bb0000"/>
+      <circle cx="18.5" cy="17" r="1.5" fill="#1a0000" opacity=".85"/>
+      <circle cx="23.5" cy="17" r="1.5" fill="#1a0000" opacity=".85"/>
+      <line x1="12" y1="27" x2="0" y2="20" stroke="#880000" stroke-width="1.4"/>
+      <line x1="12" y1="31" x2="0" y2="31" stroke="#880000" stroke-width="1.4"/>
+      <line x1="12" y1="35" x2="1" y2="41" stroke="#880000" stroke-width="1.4"/>
+      <line x1="30" y1="27" x2="42" y2="20" stroke="#880000" stroke-width="1.4"/>
+      <line x1="30" y1="31" x2="42" y2="31" stroke="#880000" stroke-width="1.4"/>
+      <line x1="30" y1="35" x2="41" y2="41" stroke="#880000" stroke-width="1.4"/>
+    </svg>
+  </div>
+</div>
+<div class="spider-hang sp-d">
+  <div class="thread"></div>
+  <div class="body">
+    <svg width="24" height="28" viewBox="0 0 42 46">
+      <ellipse cx="21" cy="32" rx="9" ry="10" fill="#991111"/>
+      <circle cx="21" cy="18" r="7" fill="#991111"/>
+      <line x1="12" y1="28" x2="0" y2="22" stroke="#771111" stroke-width="1.3"/>
+      <line x1="12" y1="32" x2="0" y2="32" stroke="#771111" stroke-width="1.3"/>
+      <line x1="30" y1="28" x2="42" y2="22" stroke="#771111" stroke-width="1.3"/>
+      <line x1="30" y1="32" x2="42" y2="32" stroke="#771111" stroke-width="1.3"/>
+    </svg>
+  </div>
+</div>
+<div class="spider-hang sp-e">
+  <div class="thread"></div>
+  <div class="body">
+    <svg width="32" height="36" viewBox="0 0 42 46">
+      <ellipse cx="21" cy="32" rx="9" ry="10" fill="#aa1111"/>
+      <circle cx="21" cy="18" r="7" fill="#aa1111"/>
+      <circle cx="18.5" cy="17" r="1.4" fill="#1a0000" opacity=".8"/>
+      <circle cx="23.5" cy="17" r="1.4" fill="#1a0000" opacity=".8"/>
+      <line x1="12" y1="27" x2="0" y2="20" stroke="#881111" stroke-width="1.3"/>
+      <line x1="12" y1="31" x2="0" y2="31" stroke="#881111" stroke-width="1.3"/>
+      <line x1="12" y1="35" x2="2" y2="41" stroke="#881111" stroke-width="1.3"/>
+      <line x1="30" y1="27" x2="42" y2="20" stroke="#881111" stroke-width="1.3"/>
+      <line x1="30" y1="31" x2="42" y2="31" stroke="#881111" stroke-width="1.3"/>
+      <line x1="30" y1="35" x2="40" y2="41" stroke="#881111" stroke-width="1.3"/>
+    </svg>
+  </div>
+</div>
+<div class="spider-hang sp-f">
+  <div class="thread"></div>
+  <div class="body">
+    <svg width="20" height="22" viewBox="0 0 42 46">
+      <ellipse cx="21" cy="32" rx="9" ry="10" fill="#881111"/>
+      <circle cx="21" cy="18" r="7" fill="#881111"/>
+      <line x1="12" y1="29" x2="0" y2="23" stroke="#661111" stroke-width="1.2"/>
+      <line x1="12" y1="33" x2="0" y2="33" stroke="#661111" stroke-width="1.2"/>
+      <line x1="30" y1="29" x2="42" y2="23" stroke="#661111" stroke-width="1.2"/>
+      <line x1="30" y1="33" x2="42" y2="33" stroke="#661111" stroke-width="1.2"/>
+    </svg>
+  </div>
+</div>
+
+<!-- ═══ ARANHAS NO CHÃO (2) ══════════════════════════ -->
+<div class="sp-floor sp-floor-l" style="opacity:.18">
+  <svg width="30" height="34" viewBox="0 0 42 46">
+    <ellipse cx="21" cy="32" rx="9" ry="10" fill="#cc0000"/>
+    <circle cx="21" cy="18" r="7" fill="#cc0000"/>
+    <line x1="12" y1="27" x2="0" y2="20" stroke="#990000" stroke-width="1.3"/>
+    <line x1="12" y1="31" x2="0" y2="31" stroke="#990000" stroke-width="1.3"/>
+    <line x1="30" y1="27" x2="42" y2="20" stroke="#990000" stroke-width="1.3"/>
+    <line x1="30" y1="31" x2="42" y2="31" stroke="#990000" stroke-width="1.3"/>
+  </svg>
+</div>
+<div class="sp-floor sp-floor-r" style="opacity:.15">
+  <svg width="24" height="28" viewBox="0 0 42 46">
+    <ellipse cx="21" cy="32" rx="9" ry="10" fill="#bb0000"/>
+    <circle cx="21" cy="18" r="7" fill="#bb0000"/>
+    <line x1="12" y1="28" x2="0" y2="22" stroke="#880000" stroke-width="1.2"/>
+    <line x1="12" y1="32" x2="0" y2="32" stroke="#880000" stroke-width="1.2"/>
+    <line x1="30" y1="28" x2="42" y2="22" stroke="#880000" stroke-width="1.2"/>
+    <line x1="30" y1="32" x2="42" y2="32" stroke="#880000" stroke-width="1.2"/>
+  </svg>
+</div>
+
+<!-- ═══ ARANHAS CENTRO TOPO (3) ══════════════════════ -->
+<div class="spider-hang sp-top-c">
+  <div class="thread"></div>
+  <div class="body">
+    <svg width="36" height="40" viewBox="0 0 42 46">
+      <ellipse cx="21" cy="32" rx="9" ry="10" fill="#cc0000"/>
+      <circle cx="21" cy="18" r="7" fill="#cc0000"/>
+      <circle cx="18.5" cy="17" r="1.5" fill="#1a0000" opacity=".9"/>
+      <circle cx="23.5" cy="17" r="1.5" fill="#1a0000" opacity=".9"/>
+      <line x1="12" y1="27" x2="0" y2="20" stroke="#990000" stroke-width="1.3"/>
+      <line x1="12" y1="31" x2="0" y2="31" stroke="#990000" stroke-width="1.3"/>
+      <line x1="12" y1="35" x2="1" y2="41" stroke="#990000" stroke-width="1.3"/>
+      <line x1="30" y1="27" x2="42" y2="20" stroke="#990000" stroke-width="1.3"/>
+      <line x1="30" y1="31" x2="42" y2="31" stroke="#990000" stroke-width="1.3"/>
+      <line x1="30" y1="35" x2="41" y2="41" stroke="#990000" stroke-width="1.3"/>
+    </svg>
+  </div>
+</div>
+<div class="spider-hang sp-top-cl">
+  <div class="thread"></div>
+  <div class="body">
+    <svg width="26" height="30" viewBox="0 0 42 46">
+      <ellipse cx="21" cy="32" rx="9" ry="10" fill="#aa0000"/>
+      <circle cx="21" cy="18" r="7" fill="#aa0000"/>
+      <line x1="12" y1="27" x2="0" y2="20" stroke="#880000" stroke-width="1.3"/>
+      <line x1="12" y1="31" x2="0" y2="31" stroke="#880000" stroke-width="1.3"/>
+      <line x1="30" y1="27" x2="42" y2="20" stroke="#880000" stroke-width="1.3"/>
+      <line x1="30" y1="31" x2="42" y2="31" stroke="#880000" stroke-width="1.3"/>
+    </svg>
+  </div>
+</div>
+<div class="spider-hang sp-top-cr">
+  <div class="thread"></div>
+  <div class="body">
+    <svg width="22" height="24" viewBox="0 0 42 46">
+      <ellipse cx="21" cy="32" rx="9" ry="10" fill="#bb1111"/>
+      <circle cx="21" cy="18" r="7" fill="#bb1111"/>
+      <line x1="12" y1="28" x2="0" y2="22" stroke="#881111" stroke-width="1.2"/>
+      <line x1="12" y1="32" x2="0" y2="32" stroke="#881111" stroke-width="1.2"/>
+      <line x1="30" y1="28" x2="42" y2="22" stroke="#881111" stroke-width="1.2"/>
+      <line x1="30" y1="32" x2="42" y2="32" stroke="#881111" stroke-width="1.2"/>
+    </svg>
+  </div>
+</div>
+
+<!-- ═══ ARANHAS CENTRO BAIXO (3) ═════════════════════ -->
+<div class="sp-bot-c" style="opacity:.17">
+  <svg width="34" height="38" viewBox="0 0 42 46">
+    <ellipse cx="21" cy="32" rx="9" ry="10" fill="#cc0000"/>
+    <circle cx="21" cy="18" r="7" fill="#cc0000"/>
+    <circle cx="18.5" cy="17" r="1.5" fill="#1a0000" opacity=".85"/>
+    <circle cx="23.5" cy="17" r="1.5" fill="#1a0000" opacity=".85"/>
+    <line x1="12" y1="27" x2="0" y2="20" stroke="#990000" stroke-width="1.3"/>
+    <line x1="12" y1="31" x2="0" y2="31" stroke="#990000" stroke-width="1.3"/>
+    <line x1="12" y1="35" x2="1" y2="41" stroke="#990000" stroke-width="1.3"/>
+    <line x1="30" y1="27" x2="42" y2="20" stroke="#990000" stroke-width="1.3"/>
+    <line x1="30" y1="31" x2="42" y2="31" stroke="#990000" stroke-width="1.3"/>
+    <line x1="30" y1="35" x2="41" y2="41" stroke="#990000" stroke-width="1.3"/>
+  </svg>
+</div>
+<div class="sp-bot-cl" style="opacity:.14">
+  <svg width="24" height="28" viewBox="0 0 42 46">
+    <ellipse cx="21" cy="32" rx="9" ry="10" fill="#aa0000"/>
+    <circle cx="21" cy="18" r="7" fill="#aa0000"/>
+    <line x1="12" y1="28" x2="0" y2="22" stroke="#880000" stroke-width="1.2"/>
+    <line x1="12" y1="32" x2="0" y2="32" stroke="#880000" stroke-width="1.2"/>
+    <line x1="30" y1="28" x2="42" y2="22" stroke="#880000" stroke-width="1.2"/>
+    <line x1="30" y1="32" x2="42" y2="32" stroke="#880000" stroke-width="1.2"/>
+  </svg>
+</div>
+<div class="sp-bot-cr" style="opacity:.12">
+  <svg width="20" height="22" viewBox="0 0 42 46">
+    <ellipse cx="21" cy="32" rx="9" ry="10" fill="#991111"/>
+    <circle cx="21" cy="18" r="7" fill="#991111"/>
+    <line x1="12" y1="29" x2="2" y2="23" stroke="#771111" stroke-width="1.1"/>
+    <line x1="12" y1="33" x2="0" y2="33" stroke="#771111" stroke-width="1.1"/>
+    <line x1="30" y1="29" x2="40" y2="23" stroke="#771111" stroke-width="1.1"/>
+    <line x1="30" y1="33" x2="42" y2="33" stroke="#771111" stroke-width="1.1"/>
+  </svg>
+</div>
+
+<!-- ═══ SPLASH ════════════════════════════════════════ -->
+<div id="s-splash" class="screen active">
+  <div class="splash-inner">
+    <div class="splash-eyebrow">Semana Paulo Freire · 2°DS</div>
+    <div class="splash-logo">Pose<span>Memory</span></div>
+    <div class="splash-tagline">1 dupla · 7 poses · 1 campeão</div>
+    <div class="splash-dots">
+      <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+    </div>
+    <button onclick="showScreen('s-names')" style="padding:13px 40px;font-size:15px" class="red">
+      Começar <i class="ti ti-arrow-right"></i>
+    </button>
+    <div class="splash-hint">© Isaac Maiolo · Bruno Pereira · Sarah Giovanna · Jaquelyne Freitas</div>
+  </div>
+</div>
+
+<!-- ═══ NOMES ═════════════════════════════════════════ -->
+<div id="s-names" class="screen">
+  <div class="names-inner">
+    <div class="logo" style="font-size:28px;margin-bottom:8px">Pose<span>Memory</span></div>
+    <div class="sub" style="font-size:15px;color:var(--fg2);margin-bottom:2.5rem">Quem vai jogar hoje?</div>
+    <div class="names-form">
+      <div class="field">
+        <label class="lbl">Jogador 1</label>
+        <input type="text" id="name1" placeholder="Nome do primeiro jogador" maxlength="20">
+      </div>
+      <div class="field">
+        <label class="lbl">Jogador 2</label>
+        <input type="text" id="name2" placeholder="Nome do segundo jogador" maxlength="20">
+      </div>
+      <button onclick="startUpload()" style="margin-top:8px;width:100%;justify-content:center;font-size:14px" class="red">
+        Próximo <i class="ti ti-arrow-right"></i>
+      </button>
+    </div>
+    <div class="back-link" onclick="showScreen('s-splash')"><i class="ti ti-arrow-left"></i> Voltar</div>
+  </div>
+</div>
+
+<!-- ═══ UPLOAD POSES ══════════════════════════════════ -->
+<div id="s-upload" class="screen">
+  <div class="wrap">
+    <div style="margin-bottom:16px;margin-top:1rem">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+        <span class="lbl">Foto <span id="step-n">1</span> de 7</span>
+        <span class="lbl" id="step-pct">0%</span>
+      </div>
+      <div class="prog-track"><div class="prog-bar" id="prog-bar" style="width:0%"></div></div>
+    </div>
+    <div class="pose-card">
+      <i id="pose-icon" class="ti" style="font-size:44px;color:var(--fg)"></i>
+      <div style="font-size:22px;font-weight:500;margin-top:8px" id="pose-title"></div>
+      <div style="font-size:13px;color:var(--fg2);margin-top:4px" id="pose-desc"></div>
+    </div>
+    <div class="inst-list">
+      <div class="inst-row"><div class="inst-num">1</div><div style="font-size:13px;color:var(--fg2)">Abra o <a href="https://webcamtoy.com/" target="_blank" rel="noopener">Webcam Toy <i class="ti ti-external-link" style="font-size:11px"></i></a>, escolha um filtro e tire a foto</div></div>
+      <div class="inst-row"><div class="inst-num">2</div><div style="font-size:13px;color:var(--fg2)">Salve a imagem no computador</div></div>
+      <div class="inst-row"><div class="inst-num">3</div><div style="font-size:13px;color:var(--fg2)">Envie clicando na área abaixo</div></div>
+    </div>
+    <div class="up-area">
+      <div class="up-ph" id="pose-up-ph">
+        <i class="ti ti-upload" style="font-size:30px;color:var(--fg2)"></i>
+        <span style="font-size:13px;color:var(--fg2)">Clique para enviar a foto</span>
+      </div>
+      <div class="up-prev" id="pose-up-prev"><img id="pose-photo" alt="preview"><div class="swap-lbl">Clique para trocar</div></div>
+      <input type="file" id="pose-file" accept="image/*" style="position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%">
+    </div>
+    <div class="row2" style="margin-top:12px">
+      <button id="btn-pose-prev" class="ghost" onclick="prevPose()" disabled style="flex:1">
+        <i class="ti ti-arrow-left"></i> Voltar
+      </button>
+      <button id="btn-pose-next" onclick="nextPose()" disabled style="flex:2" class="red">
+        Próxima pose <i class="ti ti-arrow-right"></i>
+      </button>
+    </div>
+    <div class="back-link" onclick="showScreen('s-names')"><i class="ti ti-arrow-left"></i> Voltar aos nomes</div>
+  </div>
+</div>
+
+<!-- ═══ READY ═════════════════════════════════════════ -->
+<div id="s-ready" class="screen">
+  <div class="wrap">
+    <div style="text-align:center;padding:1.75rem 0 1.25rem">
+      <i class="ti ti-check" style="font-size:40px;color:var(--success)"></i>
+      <div style="font-size:22px;font-weight:500;margin-top:10px">Tudo pronto!</div>
+      <div style="font-size:14px;color:var(--fg2);margin-top:5px">As 7 poses foram capturadas. Prontos pra jogar?</div>
+    </div>
+    <div id="photos-preview" class="ready-grid"></div>
+    <button onclick="startGame()" style="width:100%;margin-top:1.5rem;justify-content:center;font-size:14px;padding:13px" class="red">
+      <i class="ti ti-player-play"></i> Começar o jogo
+    </button>
+    <div class="back-link" onclick="goBackFromReady()"><i class="ti ti-arrow-left"></i> Voltar para as fotos</div>
+  </div>
+</div>
+
+<!-- ═══ JOGO ══════════════════════════════════════════ -->
+<div id="s-game" class="screen">
+  <div class="wrap-wide">
+    <div class="pm-header">
+      <div class="logo" style="font-size:16px">Pose<span>Memory</span></div>
+      <div class="pm-scores">
+        <div class="pm-player" id="p1b"><div class="pm-pname" id="pn1">J1</div><div class="pm-score" id="sc1">0</div></div>
+        <div style="width:1px;height:24px;background:var(--border2)"></div>
+        <div class="pm-player" id="p2b"><div class="pm-pname" id="pn2">J2</div><div class="pm-score" id="sc2">0</div></div>
+      </div>
+    </div>
+    <div class="pm-turn">Vez de: <span id="turn-nm">—</span></div>
+    <div class="pm-grid" id="grid"></div>
+    <div class="pm-status"><span id="pleft">7 pares restantes</span><span id="atts">0 tentativas</span></div>
+  </div>
+
+  <div class="pm-overlay" id="troll-ov" style="display:none;flex-direction:column;gap:0;padding:0;background:rgba(0,0,0,.92)">
+    <div id="troll-ov-inner" style="width:100%;max-width:480px;display:flex;flex-direction:column;align-items:center;gap:0;padding:0 1rem">
+      <div id="troll-phrase" style="font-size:22px;font-weight:600;color:var(--accent);text-align:center;padding:1.5rem 0 1rem;letter-spacing:.5px;text-shadow:0 0 20px rgba(229,62,62,.6)"></div>
+      <div style="width:100%;aspect-ratio:4/3;border-radius:var(--r);overflow:hidden;border:2.5px solid var(--accent);box-shadow:0 0 32px rgba(229,62,62,.4)">
+        <img id="troll-ov-img" alt="troll" style="width:100%;height:100%;object-fit:contain;background:#0d0d0d;display:block">
+      </div>
+      <button onclick="closeTroll()" class="red" style="margin-top:1.25rem;margin-bottom:1.5rem;padding:12px 36px;font-size:14px">
+        ops... 💀
+      </button>
+    </div>
+  </div>
+
+  <div class="pm-overlay" id="go-ov" style="display:none">
+    <div class="pm-modal">
+      <i class="ti ti-trophy" style="font-size:52px;color:var(--warning)"></i>
+      <div class="pm-modal-title" id="win-nm">—</div>
+      <div class="pm-modal-sub" id="win-sub">—</div>
+      <div style="display:flex;gap:24px;align-items:center;justify-content:center;width:100%">
+        <div style="text-align:center"><div class="pm-score" id="fn1">0</div><div class="pm-pname" id="fl1">—</div></div>
+        <div style="width:1px;height:28px;background:var(--border2)"></div>
+        <div style="text-align:center"><div class="pm-score" id="fn2">0</div><div class="pm-pname" id="fl2">—</div></div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px;width:100%">
+        <button onclick="goToWinnerPhoto()" style="width:100%" class="red"><i class="ti ti-camera"></i> Resultado final</button>
+        <button class="ghost" onclick="restartGame()" style="width:100%"><i class="ti ti-refresh"></i> Jogar novamente</button>
+        <button class="ghost" onclick="goHome()" style="width:100%"><i class="ti ti-home"></i> Início</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ FOTO DO CAMPEÃO ════════════════════════════════ -->
+<div id="s-winner-photo" class="screen">
+  <div class="wrap">
+    <div style="text-align:center;padding:1.75rem 0 1.25rem">
+      <i class="ti ti-trophy" style="font-size:44px;color:var(--warning)"></i>
+      <div style="font-size:22px;font-weight:500;margin-top:10px" id="winner-photo-title">Foto do Campeão!</div>
+      <div style="font-size:14px;color:var(--fg2);margin-top:5px">Pose de vencedor — vai pro álbum da turma!</div>
+    </div>
+    <div class="inst-list">
+      <div class="inst-row"><div class="inst-num">1</div><div style="font-size:13px;color:var(--fg2)">Abra o <a href="https://webcamtoy.com/" target="_blank" rel="noopener">Webcam Toy <i class="ti ti-external-link" style="font-size:11px"></i></a> e tire a foto de vitória</div></div>
+      <div class="inst-row"><div class="inst-num">2</div><div style="font-size:13px;color:var(--fg2)">Salve e envie abaixo</div></div>
+    </div>
+    <div class="up-area">
+      <div class="up-ph" id="winner-up-ph"><i class="ti ti-upload" style="font-size:30px;color:var(--fg2)"></i><span style="font-size:13px;color:var(--fg2)">Clique para enviar</span></div>
+      <div class="up-prev" id="winner-up-prev"><img id="winner-photo-img" alt="campeão"><div class="swap-lbl">Clique para trocar</div></div>
+      <input type="file" id="winner-file" accept="image/*" style="position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%">
+    </div>
+    <button id="btn-winner-next" onclick="goToLoserPhoto()" disabled style="width:100%;margin-top:12px;justify-content:center" class="red">
+      Próximo: foto do derrotado <i class="ti ti-arrow-right"></i>
+    </button>
+  </div>
+</div>
+
+<!-- ═══ FOTO DO DERROTADO ══════════════════════════════ -->
+<div id="s-loser-photo" class="screen">
+  <div class="wrap">
+    <div style="text-align:center;padding:1.75rem 0 1.25rem">
+      <i class="ti ti-skull" style="font-size:44px;color:var(--fg2)"></i>
+      <div style="font-size:22px;font-weight:500;margin-top:10px" id="loser-photo-title">Foto do Derrotado</div>
+      <div style="font-size:14px;color:var(--fg2);margin-top:5px">Capricha na cara! Vai pro álbum da turma.</div>
+    </div>
+    <div class="inst-list">
+      <div class="inst-row"><div class="inst-num">1</div><div style="font-size:13px;color:var(--fg2)">Abra o <a href="https://webcamtoy.com/" target="_blank" rel="noopener">Webcam Toy <i class="ti ti-external-link" style="font-size:11px"></i></a> e tire a foto do derrotado</div></div>
+      <div class="inst-row"><div class="inst-num">2</div><div style="font-size:13px;color:var(--fg2)">Salve e envie abaixo</div></div>
+    </div>
+    <div class="up-area">
+      <div class="up-ph" id="loser-up-ph"><i class="ti ti-upload" style="font-size:30px;color:var(--fg2)"></i><span style="font-size:13px;color:var(--fg2)">Clique para enviar</span></div>
+      <div class="up-prev" id="loser-up-prev"><img id="loser-photo-img" alt="derrotado"><div class="swap-lbl">Clique para trocar</div></div>
+      <input type="file" id="loser-file" accept="image/*" style="position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%">
+    </div>
+    <button id="btn-loser-next" onclick="showFinalResult()" disabled style="width:100%;margin-top:12px;justify-content:center" class="red">
+      Ver resultado final <i class="ti ti-arrow-right"></i>
+    </button>
+    <div class="back-link" onclick="showScreen('s-winner-photo')"><i class="ti ti-arrow-left"></i> Voltar</div>
+  </div>
+</div>
+
+<!-- ═══ RESULTADO FINAL ════════════════════════════════ -->
+<div id="s-result" class="screen">
+  <div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem 1rem">
+  <div style="width:100%;max-width:480px">
+    <div class="lbl" style="text-align:center;margin-bottom:16px">Resultado final</div>
+    <div class="result-card">
+      <div class="rc-header">
+        <div class="logo" style="font-size:15px">Pose<span>Memory</span></div>
+        <div class="lbl" id="rc-date"></div>
+      </div>
+      <div class="rc-row w-row">
+        <div style="display:flex;align-items:center;gap:10px">
+          <i class="ti ti-trophy" style="font-size:20px;color:var(--warning)"></i>
+          <div><div class="lbl">Campeão</div><div style="font-size:17px;font-weight:500;margin-top:2px" id="rc-winner-name">—</div></div>
+        </div>
+        <div style="text-align:right"><div style="font-size:28px;font-weight:500" id="rc-winner-score">0</div><div class="lbl">pares</div></div>
+      </div>
+      <div class="rc-row">
+        <div style="display:flex;align-items:center;gap:10px">
+          <i class="ti ti-skull" style="font-size:20px;color:var(--fg2)"></i>
+          <div><div class="lbl">Derrotado</div><div style="font-size:17px;font-weight:500;margin-top:2px" id="rc-loser-name">—</div></div>
+        </div>
+        <div style="text-align:right"><div style="font-size:28px;font-weight:500;color:var(--fg2)" id="rc-loser-score">0</div><div class="lbl">pares</div></div>
+      </div>
+      <div class="rc-photos" id="rc-photos">
+        <div class="rc-cell">
+          <img id="rc-winner-img" alt="campeão">
+          <div class="rc-cell-lbl" id="rc-winner-lbl">Campeão</div>
+          <div class="stamp stamp-w">GANHOU</div>
+        </div>
+        <div class="rc-cell">
+          <img id="rc-loser-img" alt="derrotado">
+          <div class="rc-cell-lbl" id="rc-loser-lbl">Derrotado</div>
+          <div class="stamp stamp-l">PERDEU</div>
+        </div>
+      </div>
+    </div>
+    <div class="row2" style="margin-top:14px">
+      <button class="ghost" onclick="restartGame()" style="flex:1"><i class="ti ti-refresh"></i> Jogar de novo</button>
+      <button class="ghost" onclick="goHome()" style="flex:1"><i class="ti ti-home"></i> Início</button>
+    </div>
+
+    <div class="result-note">
+      <strong>Próximo passo:</strong> Agora é hora de montar a sua página no álbum da turma!<br>
+      Abra o template no Canva, adicione as fotos de hoje e personalize do seu jeito.
+    </div>
+  </div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
